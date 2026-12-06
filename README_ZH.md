@@ -173,10 +173,15 @@ hkit pipeline \
   - 可直接体验我已整理好**精选亚洲高频实剪母库 + 人工复核**的现成试发服务：
     - **档位 A · 体验避坑包**：16–20 款亚洲高频实剪 2K 真脸图 + 九宫格对比大图（24h 交付）
     - **档位 B · 专属选型报告**：脸型骨相诊断 + 30 款定制试发 + TOP 3 推荐/避雷 + 发色与托尼沟通参数单（48h 1V1 复核交付）
-  - 👉 **WeChat：`vincevincevinceJ`**（添加请备注「试发」）
+  - 👉 扫描下方微信二维码或添加 **`vincevincevinceJ`**（备注「试发」）
 - **美发沙龙 / 造型工作室 / 假发电商合作（B 端定制）**：
   - 支持将你门店的招牌剪发/烫染款式或全店假发 SKU 建为专属私有母库，现场 iPad/Web 30 秒生成顾客本人真脸上头照，直接拉升烫染与假发成单率。
-  - 👉 **WeChat：`vincevincevinceJ`**（添加请备注「沙龙合作」）
+  - 👉 扫描下方微信二维码或添加 **`vincevincevinceJ`**（备注「沙龙合作」）
+
+<p align="center">
+  <img src="./assets/wechat_qr.jpg" width="180" alt="微信二维码 - Vince J" /><br/>
+  <sub><b>WeChat：</b><code>vincevincevinceJ</code>（添加请备注「试发」或「沙龙合作」）</sub>
+</p>
 
 ---
 

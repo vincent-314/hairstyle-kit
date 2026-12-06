@@ -177,8 +177,13 @@ To respect image copyright and keep this repository 100% clean, `hairstyle-kit` 
 | Component | Availability | What's Included |
 |---|---|---|
 | **Core Engine (`hairstyle-kit`)** | **100% Open Source (MIT)** | Deduplicator, anti-drift prompt templates, Ark Seedream & OpenAI-compat providers, comparison grid builder, HTML/CSS/SVG → Chrome 2x Retina report renderer, and 9 original copyright-free demo assets. |
-| **Don't want to configure Python / API keys?** | **Managed Service (C-End)** | Send 1–3 clear front selfies to receive curated Asian wearable try-on packs (16–30 styles) or a human-reviewed 1v1 Bespoke Hairstyle Consultation Report. Contact **WeChat: `vincevincevinceJ`** (note: `Hair Try-On`). |
-| **Hair Salons & Wig E-Commerce** | **B2B Custom / White-Label** | Custom in-store iPad/Web fitting station loaded with your salon's signature cuts or wig SKUs to lift perm/color conversion rates. Contact **WeChat: `vincevincevinceJ`** (note: `Salon B2B`). |
+| **Don't want to configure Python / API keys?** | **Managed Service (C-End)** | Send 1–3 clear front selfies to receive curated Asian wearable try-on packs (16–30 styles) or a human-reviewed 1v1 Bespoke Hairstyle Consultation Report. Scan WeChat QR below or add **`vincevincevinceJ`** (note: `Hair Try-On`). |
+| **Hair Salons & Wig E-Commerce** | **B2B Custom / White-Label** | Custom in-store iPad/Web fitting station loaded with your salon's signature cuts or wig SKUs to lift perm/color conversion rates. Scan WeChat QR below or add **`vincevincevinceJ`** (note: `Salon B2B`). |
+
+<p align="center">
+  <img src="./assets/wechat_qr.jpg" width="180" alt="WeChat QR Code - Vince J" /><br/>
+  <sub><b>WeChat:</b> <code>vincevincevinceJ</code> (Note: <code>Hair Try-On</code> or <code>Salon B2B</code>)</sub>
+</p>
 
 ---
 
