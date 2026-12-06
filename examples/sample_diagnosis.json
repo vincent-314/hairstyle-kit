@@ -1,0 +1,60 @@
+{
+  "client_label": "DEMO-2026-001",
+  "face_shape": "柔润鹅蛋微圆脸",
+  "facial_thirds": "1 : 1.04 : 0.96",
+  "crown_advice": "建议垫高 1.5cm",
+  "golden_zone": "下颌至锁骨下 3cm",
+  "cheekbone_note": "颧骨微阔 → 八字侧修饰",
+  "jawline_note": "下颌柔顺 · 锁骨层次更显瘦",
+  "top_recommendations": [
+    {
+      "code": "S03",
+      "name": "高层次锁骨发",
+      "reason": "修饰颧骨与下颌线条"
+    },
+    {
+      "code": "S05",
+      "name": "八字刘海大波浪",
+      "reason": "拉高颅顶 · 氛围拉满"
+    },
+    {
+      "code": "S02",
+      "name": "韩系挂耳短发",
+      "reason": "露耳利落 · 视觉减龄"
+    }
+  ],
+  "avoid_styles": [
+    {
+      "code": "S06",
+      "name": "空气刘海蛋卷头",
+      "tag": "慎选 · 易显脸宽",
+      "reason": "横向膨胀感偏强，易放大中庭宽度，发量多者慎烫"
+    },
+    {
+      "code": "S01",
+      "name": "齐刘海内扣波波",
+      "tag": "慎选 · 易压重心",
+      "reason": "视觉重心下移至下颌角，易显得沉闷不够轻盈"
+    }
+  ],
+  "tony_spec": {
+    "length": "锁骨下 2–3cm 轻层次",
+    "bangs": "法式八字 · 颧骨处自然转折",
+    "layers": "脸周高层次羽毛收尾",
+    "perm": "32mm 大杠自然外翻 + 摩根烫垫顶"
+  },
+  "color_swatches": [
+    {
+      "name": "冷黑茶",
+      "hex": "#2A221E"
+    },
+    {
+      "name": "摩卡棕",
+      "hex": "#593C2C"
+    },
+    {
+      "name": "蜂蜜栗",
+      "hex": "#7A5438"
+    }
+  ]
+}

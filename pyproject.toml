@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hairstyle-kit"
+version = "0.1.0"
+description = "Open-Core AI hairstyle try-on & face-proportion consultation report pipeline (Seedream / OpenAI-compatible + deterministic HTML-to-PNG rendering)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+hkit = "hkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hkit*"]
+
+[tool.setuptools.package-data]
+hkit = ["templates/*.html"]

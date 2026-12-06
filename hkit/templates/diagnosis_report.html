@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1242px;
+    height: 1656px;
+    overflow: hidden;
+    background: radial-gradient(circle at 82% 8%, #FDFBF7 0%, #F5EFE6 52%, #ECE4D8 100%);
+    font-family: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+    color: #1B1917;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    width: 1242px;
+    height: 1656px;
+    padding: 40px 52px 36px 52px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #1D1A17;
+    color: #F3DEC0;
+    font-size: 19px;
+    font-weight: 700;
+    padding: 8px 20px;
+    border-radius: 999px;
+  }
+  .client-tag {
+    font-size: 18px;
+    font-weight: 700;
+    color: #8A7358;
+    letter-spacing: 0.8px;
+  }
+  .title {
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 1.2;
+    color: #181614;
+    margin-bottom: 8px;
+  }
+  .title span {
+    color: #9E6E35;
+    background: linear-gradient(180deg, rgba(182,139,85,0) 64%, rgba(216,173,110,0.28) 64%);
+    padding: 0 5px;
+  }
+  .subtitle {
+    font-size: 20px;
+    color: #5E554B;
+  }
+
+  .board {
+    flex: 1;
+    margin: 22px 0;
+    background: #FFFFFF;
+    border-radius: 26px;
+    padding: 24px;
+    display: grid;
+    grid-template-columns: 472px 1fr;
+    gap: 22px;
+    box-shadow: 0 18px 46px rgba(42, 31, 20, 0.08);
+    border: 1px solid rgba(158, 110, 53, 0.18);
+  }
+  .left-col, .right-col {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .card {
+    background: #FAF7F2;
+    border-radius: 18px;
+    padding: 15px;
+    border: 1px solid rgba(158, 110, 53, 0.16);
+  }
+  .sec-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  .sec-title {
+    font-size: 19px;
+    font-weight: 800;
+    color: #1F1B17;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .num {
+    background: #1F1B17;
+    color: #F3DEC0;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 6px;
+  }
+  .sec-sub {
+    font-size: 14px;
+    font-weight: 600;
+    color: #9E6E35;
+  }
+  .face-wrap {
+    position: relative;
+    width: 100%;
+    height: 495px;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #EFEAE2;
+  }
+  .face-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 12%;
+  }
+  .diag-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .diag-tag {
+    position: absolute;
+    background: rgba(24, 21, 18, 0.8);
+    color: #FFF8EE;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 5px 11px;
+    border-radius: 8px;
+    border: 1px solid rgba(216, 173, 110, 0.45);
+  }
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .pill {
+    background: #FFFFFF;
+    border: 1px solid rgba(158, 110, 53, 0.25);
+    color: #4D3F31;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 5px 11px;
+    border-radius: 7px;
+  }
+
+  .spec-card {
+    background: #1F1B18;
+    color: #F8F3EC;
+    border-radius: 18px;
+    padding: 18px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .spec-title { font-size: 19px; font-weight: 800; color: #F3DEC0; }
+  .spec-tag {
+    font-size: 13px; color: #D8AD6E;
+    background: rgba(216, 173, 110, 0.16);
+    padding: 4px 10px; border-radius: 999px; font-weight: 700;
+  }
+  .tony-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 14px 0;
+  }
+  .tony-item {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .tony-k { font-size: 12px; color: #BBA996; margin-bottom: 4px; }
+  .tony-v { font-size: 15px; font-weight: 700; color: #FFFFFF; line-height: 1.35; }
+  .swatch-row {
+    display: flex; align-items: center; justify-content: space-between;
+    background: rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px;
+  }
+  .swatches { display: flex; gap: 12px; }
+  .sw { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: #E5D9CA; font-weight: 600; }
+  .sw-dot { width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.45); display: inline-block; }
+
+  .top3-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .top-card {
+    background: #FFFFFF;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(158, 110, 53, 0.22);
+  }
+  .top-img-wrap { position: relative; height: 340px; overflow: hidden; }
+  .top-img-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: center 8%; }
+  .rank-tag {
+    position: absolute; top: 8px; left: 8px;
+    background: linear-gradient(90deg, #B68B55, #8E6332);
+    color: #FFFFFF; font-size: 13px; font-weight: 800; padding: 3px 9px; border-radius: 6px;
+  }
+  .top-meta { padding: 10px 11px; }
+  .top-name { font-size: 16px; font-weight: 800; color: #1B1917; margin-bottom: 4px; }
+  .top-reason { font-size: 13px; font-weight: 600; color: #8C6638; line-height: 1.35; }
+
+  .avoid-card-box { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+  .avoid-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+  .avoid-card {
+    display: flex; align-items: center; gap: 12px;
+    background: #FFFFFF; border-radius: 14px; padding: 11px;
+    border: 1px solid rgba(180, 72, 58, 0.2);
+  }
+  .avoid-thumb { width: 112px; height: 170px; border-radius: 10px; overflow: hidden; flex-shrink: 0; }
+  .avoid-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center 8%; }
+  .avoid-pill {
+    display: inline-block; background: #FBE9E7; color: #B83D2E;
+    font-size: 13px; font-weight: 800; padding: 3px 8px; border-radius: 5px; margin-bottom: 6px;
+  }
+  .avoid-title { font-size: 17px; font-weight: 800; color: #2A2420; margin-bottom: 5px; }
+  .avoid-desc { font-size: 14px; color: #6B5F55; line-height: 1.44; }
+
+  .strip-bar {
+    background: #FFFFFF; border-radius: 14px; padding: 12px 16px;
+    border: 1px dashed rgba(158, 110, 53, 0.35);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .strip-thumbs { display: flex; gap: 7px; }
+  .strip-thumbs img { width: 48px; height: 58px; border-radius: 8px; object-fit: cover; object-position: center 10%; }
+  .strip-more {
+    width: 48px; height: 58px; border-radius: 8px; background: #1F1B18; color: #F3DEC0;
+    font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center;
+  }
+  .strip-t1 { font-size: 17px; font-weight: 800; color: #1F1B17; text-align: right; }
+  .strip-t2 { font-size: 13px; color: #7A6E63; margin-top: 3px; text-align: right; }
+
+  .footer {
+    background: #1F1B18;
+    color: #F3DEC0;
+    border-radius: 16px;
+    padding: 16px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .footer-sub { font-size: 15px; color: #CBBCA9; font-weight: 500; }
+</style>
+</head>
+<body>
+  <div class="page">
+    <div class="header">
+      <div class="header-top">
+        <div class="badge">◆ 专属发型选型决策报告 · HairStyle-Kit</div>
+        <div class="client-tag">档案编号：{{CLIENT_LABEL}}</div>
+      </div>
+      <div class="title">个人骨相诊断 × <span>真脸试发选型单</span></div>
+      <div class="subtitle">基于原生五官高度锁定生成 · 含三庭比例分析、TOP 3 必剪推荐、避雷提醒与托尼沟通参数单</div>
+    </div>
+
+    <div class="board">
+      <div class="left-col">
+        <div class="card">
+          <div class="sec-head">
+            <div class="sec-title"><span class="num">01</span>脸型骨相与比例诊断</div>
+            <div class="sec-sub">视觉分析 + 人工复核</div>
+          </div>
+          <div class="face-wrap">
+            <img src="{{PORTRAIT_URI}}" alt="portrait" />
+            <svg class="diag-svg" viewBox="0 0 440 410" xmlns="http://www.w3.org/2000/svg">
+              <line x1="60" y1="88" x2="380" y2="88" stroke="#E5BC7E" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.9"/>
+              <line x1="60" y1="158" x2="380" y2="158" stroke="#E5BC7E" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.9"/>
+              <line x1="60" y1="228" x2="380" y2="228" stroke="#E5BC7E" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.9"/>
+              <line x1="60" y1="296" x2="380" y2="296" stroke="#E5BC7E" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.9"/>
+              <line x1="220" y1="54" x2="220" y2="320" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.65"/>
+              <circle cx="152" cy="206" r="5" fill="#E5BC7E" stroke="#181614" stroke-width="1.5"/>
+              <circle cx="288" cy="206" r="5" fill="#E5BC7E" stroke="#181614" stroke-width="1.5"/>
+              <circle cx="220" cy="296" r="5" fill="#E5BC7E" stroke="#181614" stroke-width="1.5"/>
+            </svg>
+            <div class="diag-tag" style="top: 14px; left: 14px;">三庭比例：{{FACIAL_THIRDS}}</div>
+            <div class="diag-tag" style="bottom: 62px; right: 12px;">{{CHEEKBONE_NOTE}}</div>
+            <div class="diag-tag" style="bottom: 14px; left: 14px;">{{JAWLINE_NOTE}}</div>
+          </div>
+          <div class="pills">
+            <span class="pill">脸型：{{FACE_SHAPE}}</span>
+            <span class="pill">颅顶：{{CROWN_ADVICE}}</span>
+            <span class="pill">黄金区：{{GOLDEN_ZONE}}</span>
+          </div>
+        </div>
+
+        <div class="spec-card">
+          <div>
+            <div class="sec-head" style="margin-bottom:0;">
+              <div class="spec-title">02 托尼老师沟通参数单</div>
+              <div class="spec-tag">到店直接出示</div>
+            </div>
+            <div class="tony-grid">
+              <div class="tony-item"><div class="tony-k">黄金长度</div><div class="tony-v">{{TONY_LENGTH}}</div></div>
+              <div class="tony-item"><div class="tony-k">刘海结构</div><div class="tony-v">{{TONY_BANGS}}</div></div>
+              <div class="tony-item"><div class="tony-k">修剪层次</div><div class="tony-v">{{TONY_LAYERS}}</div></div>
+              <div class="tony-item"><div class="tony-k">烫卷建议</div><div class="tony-v">{{TONY_PERM}}</div></div>
+            </div>
+            <div style="background:rgba(216,173,110,0.1);border:1px solid rgba(216,173,110,0.28);border-radius:12px;padding:12px 14px;margin-top:8px;">
+              <div style="font-size:13px;font-weight:800;color:#E5BC7E;margin-bottom:6px;">💬 到店直接这样对 Tony 说</div>
+              <div style="font-size:14px;color:#EFE7DC;line-height:1.6;">
+                ① 脸颊两侧留八字碎发，转折点落在颧骨最宽处<br/>
+                ② 后区剪轻盈羽毛层次，不要齐平一刀切压厚重<br/>
+                ③ 吹干时发根逆向提拉，保留头顶 1.5cm 蓬松度
+              </div>
+            </div>
+          </div>
+          <div class="swatch-row">
+            <div style="font-size:14px;font-weight:700;color:#E8D7C0;">显白发色建议</div>
+            <div class="swatches">{{SWATCHES_HTML}}</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-col">
+        <div class="card">
+          <div class="sec-head">
+            <div class="sec-title"><span class="num">03</span>TOP 3 显脸小必剪推荐</div>
+            <div class="sec-sub">优先照这 3 款选型</div>
+          </div>
+          <div class="top3-grid">
+            {{TOP3_HTML}}
+          </div>
+        </div>
+
+        <div class="card avoid-card-box">
+          <div>
+            <div class="sec-head">
+              <div class="sec-title"><span class="num" style="background:#B83D2E;color:#FFF;">04</span>专属避雷提醒</div>
+              <div class="sec-sub" style="color:#B83D2E;">明确标注不适配原因</div>
+            </div>
+            <div class="avoid-grid">
+              {{AVOID_HTML}}
+            </div>
+            <div style="background:#FFFFFF;border-radius:12px;padding:12px 16px;border:1px solid rgba(158,110,53,0.18);display:flex;align-items:center;justify-content:space-between;gap:14px;">
+              <div>
+                <div style="font-size:14px;font-weight:800;color:#8E6332;margin-bottom:4px;">✨ 日常打理与留存建议</div>
+                <div style="font-size:14px;color:#4E453D;line-height:1.48;">优先保留高颅顶与颧骨外侧柔和弧度；吹风时低头倒吹发根 20 秒，即可维持自然“头包脸”比例。</div>
+              </div>
+            </div>
+          </div>
+          <div class="strip-bar">
+            <div class="strip-thumbs">{{STRIP_THUMBS_HTML}}</div>
+            <div>
+              <div class="strip-t1">本次共生成 {{TOTAL_STYLES}} 款真脸试发高清图</div>
+              <div class="strip-t2">完整高清单图与九宫格拼图见交付目录</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>Generated by hairstyle-kit (Open-Core) · 先看真脸上头效果，再进理发店</div>
+      <div class="footer-sub">注：效果图供剪前选型参考，实际成品受发质发量与日常打理影响</div>
+    </div>
+  </div>
+</body>
+</html>

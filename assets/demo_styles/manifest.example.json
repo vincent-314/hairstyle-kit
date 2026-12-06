@@ -1,0 +1,67 @@
+{
+  "styles": [
+    {
+      "code": "S01",
+      "title": "齐刘海内扣波波",
+      "description": "深棕色轻薄空气齐刘海内扣下颌波波",
+      "fit_note": "乖巧减龄 · 修饰额头",
+      "reference_image": "S01.jpg"
+    },
+    {
+      "code": "S02",
+      "title": "韩系挂耳短发",
+      "description": "深棕清爽挂耳层次初恋短发",
+      "fit_note": "露耳利落 · 视觉减龄",
+      "reference_image": "S02.jpg"
+    },
+    {
+      "code": "S03",
+      "title": "高层次锁骨发",
+      "description": "自然黑锁骨高层次羽毛碎发配轻刘海",
+      "fit_note": "极佳修饰颧骨与下颌",
+      "reference_image": "S03.jpg"
+    },
+    {
+      "code": "S04",
+      "title": "高颅顶黑长直",
+      "description": "纯黑中分高颅顶清冷顺直长发",
+      "fit_note": "清冷大气 · 拉长比例",
+      "reference_image": "S04.jpg"
+    },
+    {
+      "code": "S05",
+      "title": "八字刘海大波浪",
+      "description": "栗棕色八字刘海浪漫法式大波浪",
+      "fit_note": "拉高颅顶 · 氛围拉满",
+      "reference_image": "S05.jpg"
+    },
+    {
+      "code": "S06",
+      "title": "空气刘海蛋卷头",
+      "description": "暖棕色蓬松齐肩蛋卷中小卷",
+      "fit_note": "甜美蓬松 · 发量显多",
+      "reference_image": "S06.jpg"
+    },
+    {
+      "code": "S07",
+      "title": "法式外翻锁骨发",
+      "description": "深棕色侧分锁骨微外翻优雅短发",
+      "fit_note": "优雅知性 · 修饰下颌",
+      "reference_image": "S07.jpg"
+    },
+    {
+      "code": "S08",
+      "title": "空气刘海丸子头",
+      "description": "暖棕色空气齐刘海高颅顶清爽丸子头",
+      "fit_note": "元气显嫩 · 露出脖颈",
+      "reference_image": "S08.jpg"
+    },
+    {
+      "code": "S09",
+      "title": "温柔偏分层次长发",
+      "description": "焦糖棕偏分柔和C字层次长发",
+      "fit_note": "温柔显白 · 日常百搭",
+      "reference_image": "S09.jpg"
+    }
+  ]
+}
